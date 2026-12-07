@@ -6,7 +6,7 @@ export function Badge({ className, ...props }: ComponentPropsWithoutRef<"span">)
   return (
     <span
       className={cn(
-        "border-border text-muted inline-flex items-center rounded-full border px-2.5 py-0.5 font-mono text-xs",
+        "inline-flex items-center rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted",
         className,
       )}
       {...props}

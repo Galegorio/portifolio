@@ -47,3 +47,36 @@ export interface Practice {
   name: Localized;
   where: Localized;
 }
+
+export interface TitledText {
+  title: Localized;
+  body: Localized;
+}
+
+/** Technical case study for a project page. Sections without real content are omitted. */
+export interface CaseStudy {
+  overview: Localized;
+  /** Author's role, required for team projects. */
+  role?: Localized;
+  problem?: Localized;
+  solution?: Localized;
+  architecture?: { text: Localized; diagram: Localized };
+  features?: Localized<string[]>;
+  decisions?: TitledText[];
+  challenges?: TitledText[];
+  testing?: Localized;
+  metrics?: { value: string | Localized; label: Localized }[];
+  metricsNote?: Localized;
+  limitations?: Localized<string[]>;
+  roadmap?: Localized<string[]>;
+}
+
+/** Lighter, more visual page for Lab experiments. */
+export interface LabStudy {
+  about: Localized;
+  highlights: TitledText[];
+  /** Path to a self-contained demo in /public, rendered in a sandboxed iframe. */
+  demo?: { src: string; title: Localized };
+  note?: Localized;
+  techDetail: Localized;
+}

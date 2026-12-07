@@ -18,8 +18,8 @@ export function ThemeToggle({ className }: { className?: string }) {
       type="button"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
       className={cn(
-        "rounded-button text-muted relative inline-flex size-9 items-center justify-center",
-        "hover:bg-foreground/5 hover:text-foreground transition-colors duration-200",
+        "relative inline-flex size-9 items-center justify-center rounded-button text-muted",
+        "transition-colors duration-200 hover:bg-foreground/5 hover:text-foreground",
         className,
       )}
     >

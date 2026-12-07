@@ -10,7 +10,7 @@ export function Logo({ onNavigate }: { onNavigate?: () => void }) {
       href="/"
       onClick={onNavigate}
       aria-label={t("home")}
-      className="text-foreground text-lg font-semibold tracking-[-0.04em] transition-opacity duration-200 hover:opacity-70"
+      className="text-lg font-semibold tracking-[-0.04em] text-foreground transition-opacity duration-200 hover:opacity-70"
     >
       lr<span className="text-muted">.</span>
     </Link>

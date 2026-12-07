@@ -84,7 +84,8 @@
     "p2": "Sometimes programming is simply a way to explore an idea, satisfy a curiosity or make something I wish existed.",
     "p3": "The Lab is where I experiment: small apps, simulations, interactive pieces and creative projects that don't have to serve a commercial or professional goal.",
     "p4": "Here, curiosity is the starting point.",
-    "viewExperiment": "View experiment"
+    "viewExperiment": "View experiment",
+    "viewAll": "Visit the Lab"
   },
   "Contact": {
     "label": "Contact",
@@ -107,5 +108,48 @@
     "title": "Page not found",
     "description": "The page you are looking for does not exist or has been moved.",
     "back": "Back to home"
+  },
+  "ProjectsPage": {
+    "label": "Projects",
+    "title": "Projects",
+    "description": "Technical case studies: the problem, the decisions and how each system was built.",
+    "metaDescription": "Projects by Lailson Rodrigues: backend, APIs, systems and artificial intelligence."
+  },
+  "LabPage": {
+    "label": "Lab",
+    "title": "Lab",
+    "description": "Experiments, simulations and apps born out of curiosity.",
+    "metaDescription": "Creative coding experiments by Lailson Rodrigues."
+  },
+  "CaseStudy": {
+    "back": "All projects",
+    "backLab": "Lab",
+    "onThisPage": "On this page",
+    "overview": "Overview",
+    "role": "My role",
+    "problem": "Problem",
+    "solution": "Solution",
+    "architecture": "Architecture",
+    "features": "Features",
+    "decisions": "Engineering decisions",
+    "challenges": "Challenges",
+    "testing": "Testing",
+    "metrics": "By the numbers",
+    "limitations": "Known limitations",
+    "roadmap": "What's next",
+    "repository": "Repository",
+    "viewRepository": "View code on GitHub",
+    "status": "Status",
+    "stack": "Stack",
+    "statusActive": "Active",
+    "statusInDevelopment": "In development",
+    "statusCompleted": "Completed",
+    "next": "Next project",
+    "about": "About",
+    "highlights": "How it works",
+    "demo": "Demo",
+    "openDemo": "Open full screen",
+    "technology": "Technology",
+    "architectureDiagram": "Architecture layer diagram"
   }
 }

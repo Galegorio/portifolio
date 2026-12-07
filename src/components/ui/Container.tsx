@@ -13,6 +13,6 @@ export function Container<T extends ElementType = "div">({
 }: ContainerProps<T>) {
   const Component = as ?? "div";
   return (
-    <Component className={cn("max-w-content mx-auto w-full px-6 md:px-8", className)} {...props} />
+    <Component className={cn("mx-auto w-full max-w-content px-6 md:px-8", className)} {...props} />
   );
 }

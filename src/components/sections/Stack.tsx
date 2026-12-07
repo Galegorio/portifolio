@@ -17,7 +17,7 @@ function TierHeader({ index, title, hint }: { index: string; title: string; hint
         <span className="text-muted">{index} — </span>
         {title}
       </h3>
-      <p className="text-muted text-sm">{hint}</p>
+      <p className="text-sm text-muted">{hint}</p>
     </div>
   );
 }
@@ -31,7 +31,7 @@ export function Stack() {
     <section
       id="stack"
       aria-labelledby="stack-title"
-      className="border-border border-t py-24 md:py-32"
+      className="border-t border-border py-24 md:py-32"
     >
       <Container className="flex flex-col gap-16">
         <SectionHeading
@@ -53,7 +53,7 @@ export function Stack() {
           </ul>
         </div>
 
-        <div className="border-border grid gap-12 border-t pt-12 md:grid-cols-2">
+        <div className="grid gap-12 border-t border-border pt-12 md:grid-cols-2">
           {[
             { tier: additional, index: "02" },
             { tier: learning, index: "03" },
@@ -66,7 +66,7 @@ export function Stack() {
                     {tier.id === "learning" ? (
                       <span
                         aria-hidden="true"
-                        className="border-muted size-1.5 rounded-full border"
+                        className="size-1.5 rounded-full border border-muted"
                       />
                     ) : null}
                     {item}
@@ -77,22 +77,22 @@ export function Stack() {
           ))}
         </div>
 
-        <div className="border-border border-t pt-12">
+        <div className="border-t border-border pt-12">
           <div className="mb-6 flex flex-col gap-1">
             <h3 className="font-mono text-xs tracking-[0.16em] uppercase">
               <span className="text-muted">04 — </span>
               {t("practices")}
             </h3>
-            <p className="text-muted text-sm">{t("practicesHint")}</p>
+            <p className="text-sm text-muted">{t("practicesHint")}</p>
           </div>
           <dl className="grid gap-x-12 md:grid-cols-2">
             {practices.map((practice) => (
               <div
                 key={practice.name.en}
-                className="border-border flex items-baseline justify-between gap-6 border-b py-4"
+                className="flex items-baseline justify-between gap-6 border-b border-border py-4"
               >
                 <dt className="font-medium">{practice.name[locale]}</dt>
-                <dd className="text-muted text-right font-mono text-xs">
+                <dd className="text-right font-mono text-xs text-muted">
                   {practice.where[locale]}
                 </dd>
               </div>

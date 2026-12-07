@@ -12,10 +12,10 @@ export function BallotIllustration() {
     <div aria-hidden="true" className="flex w-full flex-col gap-2.5">
       {rows.map((row, i) => (
         <div key={row.label} className="flex items-center gap-3">
-          <span className="text-muted w-5 font-mono text-[11px]">{row.label}</span>
-          <span className="bg-foreground/[0.06] h-1.5 flex-1 overflow-hidden rounded-full">
+          <span className="w-5 font-mono text-[11px] text-muted">{row.label}</span>
+          <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-foreground/[0.06]">
             <span
-              className={i === 0 ? "bg-foreground block h-full" : "bg-foreground/35 block h-full"}
+              className={i === 0 ? "block h-full bg-foreground" : "block h-full bg-foreground/35"}
               style={{ width: `${row.value * 100}%` }}
             />
           </span>

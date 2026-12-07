@@ -84,7 +84,8 @@
     "p2": "Às vezes, programar é simplesmente uma maneira de explorar uma ideia, satisfazer uma curiosidade ou criar algo que eu gostaria que existisse.",
     "p3": "O Lab é meu espaço de experimentação, onde desenvolvo pequenas aplicações, simulações, experiências interativas e projetos criativos sem necessariamente seguir objetivos comerciais ou profissionais.",
     "p4": "Aqui, a curiosidade é o ponto de partida.",
-    "viewExperiment": "Ver experimento"
+    "viewExperiment": "Ver experimento",
+    "viewAll": "Ver o Lab"
   },
   "Contact": {
     "label": "Contato",
@@ -107,5 +108,48 @@
     "title": "Página não encontrada",
     "description": "O endereço acessado não existe ou foi movido.",
     "back": "Voltar ao início"
+  },
+  "ProjectsPage": {
+    "label": "Projetos",
+    "title": "Projetos",
+    "description": "Estudos de caso técnicos: o problema, as decisões e como cada sistema foi construído.",
+    "metaDescription": "Projetos de Lailson Rodrigues: backend, APIs, sistemas e inteligência artificial."
+  },
+  "LabPage": {
+    "label": "Lab",
+    "title": "Lab",
+    "description": "Experimentos, simulações e aplicações que nasceram da curiosidade.",
+    "metaDescription": "Experimentos de programação criativa de Lailson Rodrigues."
+  },
+  "CaseStudy": {
+    "back": "Todos os projetos",
+    "backLab": "Lab",
+    "onThisPage": "Nesta página",
+    "overview": "Visão geral",
+    "role": "Meu papel",
+    "problem": "Problema",
+    "solution": "Solução",
+    "architecture": "Arquitetura",
+    "features": "Funcionalidades",
+    "decisions": "Decisões de engenharia",
+    "challenges": "Desafios",
+    "testing": "Testes",
+    "metrics": "Em números",
+    "limitations": "Limitações conhecidas",
+    "roadmap": "Próximos passos",
+    "repository": "Repositório",
+    "viewRepository": "Ver código no GitHub",
+    "status": "Status",
+    "stack": "Stack",
+    "statusActive": "Ativo",
+    "statusInDevelopment": "Em desenvolvimento",
+    "statusCompleted": "Concluído",
+    "next": "Próximo projeto",
+    "about": "Sobre",
+    "highlights": "Como funciona",
+    "demo": "Demonstração",
+    "openDemo": "Abrir em tela cheia",
+    "technology": "Tecnologia",
+    "architectureDiagram": "Diagrama de camadas da arquitetura"
   }
 }

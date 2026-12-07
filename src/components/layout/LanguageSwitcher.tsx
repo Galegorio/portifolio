@@ -18,12 +18,12 @@ export function LanguageSwitcher({ className }: { className?: string }) {
         return (
           <span key={locale} className="flex items-center">
             {i > 0 ? (
-              <span aria-hidden="true" className="text-border-strong px-1">
+              <span aria-hidden="true" className="px-1 text-border-strong">
                 /
               </span>
             ) : null}
             {isCurrent ? (
-              <span aria-current="true" className="text-foreground px-1 py-2 uppercase">
+              <span aria-current="true" className="px-1 py-2 text-foreground uppercase">
                 <span className="sr-only">{t(locale)}: </span>
                 {locale}
               </span>
@@ -33,7 +33,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
                 locale={locale}
                 lang={locale === "pt" ? "pt-BR" : locale}
                 aria-label={t("switchTo", { language: t(locale) })}
-                className="text-muted hover:text-foreground rounded px-1 py-2 uppercase transition-colors duration-200"
+                className="rounded px-1 py-2 text-muted uppercase transition-colors duration-200 hover:text-foreground"
               >
                 {locale}
               </Link>

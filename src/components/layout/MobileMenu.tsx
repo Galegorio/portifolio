@@ -86,7 +86,7 @@ export function MobileMenu({ activeSection }: { activeSection: string | null }) 
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label={t("openMenu")}
-        className="rounded-button text-foreground hover:bg-foreground/5 inline-flex size-9 items-center justify-center transition-colors duration-200 md:hidden"
+        className="inline-flex size-9 items-center justify-center rounded-button text-foreground transition-colors duration-200 hover:bg-foreground/5 md:hidden"
       >
         <Menu aria-hidden="true" className="size-5" strokeWidth={1.5} />
       </button>
@@ -105,15 +105,15 @@ export function MobileMenu({ activeSection }: { activeSection: string | null }) 
                   animate={{ opacity: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.2, ease: [0.2, 0, 0, 1] }}
-                  className="bg-background fixed inset-0 z-50 flex flex-col md:hidden"
+                  className="fixed inset-0 z-50 flex flex-col bg-background md:hidden"
                 >
-                  <div className="h-nav border-border flex items-center justify-between border-b px-6">
+                  <div className="flex h-nav items-center justify-between border-b border-border px-6">
                     <Logo onNavigate={() => setOpen(false)} />
                     <button
                       type="button"
                       onClick={close}
                       aria-label={t("closeMenu")}
-                      className="rounded-button text-foreground hover:bg-foreground/5 inline-flex size-9 items-center justify-center transition-colors duration-200"
+                      className="inline-flex size-9 items-center justify-center rounded-button text-foreground transition-colors duration-200 hover:bg-foreground/5"
                     >
                       <X aria-hidden="true" className="size-5" strokeWidth={1.5} />
                     </button>
@@ -144,7 +144,7 @@ export function MobileMenu({ activeSection }: { activeSection: string | null }) 
                     </ul>
                   </nav>
 
-                  <div className="border-border flex items-center justify-between border-t px-6 py-4">
+                  <div className="flex items-center justify-between border-t border-border px-6 py-4">
                     <LanguageSwitcher />
                     <ThemeToggle />
                   </div>

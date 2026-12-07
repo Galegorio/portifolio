@@ -12,14 +12,14 @@ export function Hero() {
   const home = useTranslations("Home");
 
   return (
-    <section aria-labelledby="hero-title" className="pt-nav relative isolate overflow-hidden">
+    <section aria-labelledby="hero-title" className="relative isolate overflow-hidden pt-nav">
       <AmbientGlow className="-z-10" />
       <GridBackground className="-z-10" />
 
       <Container className="flex min-h-[88svh] flex-col justify-center gap-8 py-24">
-        <p className="text-muted flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs tracking-[0.16em] uppercase">
+        <p className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs tracking-[0.16em] text-muted uppercase">
           <span className="inline-flex items-center gap-2">
-            <span aria-hidden="true" className="bg-status size-1.5 rounded-full" />
+            <span aria-hidden="true" className="size-1.5 rounded-full bg-status" />
             {home("available")}
           </span>
           <span aria-hidden="true">·</span>
@@ -31,12 +31,12 @@ export function Hero() {
           className="text-[clamp(2.75rem,8.5vw,5.5rem)] leading-[0.98] font-medium tracking-[-0.045em]"
         >
           <span className="block">{t("name")}</span>
-          <span className="text-muted block">{t("role")}</span>
+          <span className="block text-muted">{t("role")}</span>
         </h1>
 
         <div className="flex max-w-[58ch] flex-col gap-4">
-          <p className="text-foreground/80 font-mono text-sm">{t("focus")}</p>
-          <p className="text-muted text-lg leading-relaxed text-pretty">{t("intro")}</p>
+          <p className="font-mono text-sm text-foreground/80">{t("focus")}</p>
+          <p className="text-lg leading-relaxed text-pretty text-muted">{t("intro")}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
@@ -60,7 +60,7 @@ export function Hero() {
           ) : (
             <button type="button" disabled className={buttonStyles({ variant: "secondary" })}>
               {t("ctaResume")}
-              <span className="text-muted font-mono text-xs">· {t("resumeSoon")}</span>
+              <span className="font-mono text-xs text-muted">· {t("resumeSoon")}</span>
             </button>
           )}
         </div>

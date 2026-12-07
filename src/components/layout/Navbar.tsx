@@ -24,13 +24,13 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        "h-nav fixed inset-x-0 top-0 z-40 border-b transition-[background-color,border-color] duration-300",
+        "fixed inset-x-0 top-0 z-40 h-nav border-b transition-[background-color,border-color] duration-300",
         scrolled
           ? "border-border bg-background/85 backdrop-blur-md"
           : "border-transparent bg-transparent",
       )}
     >
-      <div className="max-w-content mx-auto flex h-full w-full items-center justify-between px-6 md:px-8">
+      <div className="mx-auto flex h-full w-full max-w-content items-center justify-between px-6 md:px-8">
         <Logo />
 
         <nav aria-label={t("label")} className="hidden md:block">

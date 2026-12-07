@@ -46,7 +46,7 @@ export const projects: Project[] = [
       en: "A digital voting system with management, validation, persistence and vote counting.",
     },
     stack: ["Python", "Tkinter", "SQLite"],
-    status: "completed",
+    status: "in-development",
     repository: {
       url: "https://github.com/Galegorio/sistema-eleitoral",
       label: "Galegorio/sistema-eleitoral",

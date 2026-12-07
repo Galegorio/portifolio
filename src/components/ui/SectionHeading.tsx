@@ -22,9 +22,9 @@ export function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <header className={cn("flex flex-col gap-4", className)}>
-      <p className="text-muted flex items-center gap-3 font-mono text-xs tracking-[0.18em] uppercase">
+      <p className="flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-muted uppercase">
         <span>{index}</span>
-        <span aria-hidden="true" className="bg-border-strong h-px w-8" />
+        <span aria-hidden="true" className="h-px w-8 bg-border-strong" />
         <span>{label}</span>
       </p>
       <h2
@@ -33,7 +33,7 @@ export function SectionHeading({
       >
         {title}
       </h2>
-      {description ? <p className="text-muted max-w-[60ch] text-pretty">{description}</p> : null}
+      {description ? <p className="max-w-[60ch] text-pretty text-muted">{description}</p> : null}
     </header>
   );
 }

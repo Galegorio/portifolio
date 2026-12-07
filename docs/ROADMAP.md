@@ -38,7 +38,7 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] `ThemeToggle` e `LanguageSwitcher`
 - [x] Iluminação ambiente: `AmbientGlow`, `GridBackground`, grain
 
-## Fase 3 — Página inicial · `v0.4.0` · em revisão
+## Fase 3 — Página inicial · `v0.4.0` · ✅ concluída
 
 - [x] Hero
 - [x] Sobre, com formação e experiência
@@ -47,13 +47,13 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Lab
 - [x] Contato e rodapé
 
-## Fase 4 — Páginas internas · `v0.5.0`
+## Fase 4 — Páginas internas · `v0.5.0` · em revisão
 
-- [ ] Modelo de dados tipado (`src/data/`)
-- [ ] Catálogo de projetos e páginas de estudo de caso
-- [ ] Catálogo do Lab e páginas individuais
-- [ ] Ilustrações dos projetos (até chegarem as imagens reais)
-- [ ] Decidir sobre a demo ao vivo do Little Universe
+- [x] Modelo de dados tipado (`src/data/`)
+- [x] Catálogo de projetos e páginas de estudo de caso
+- [x] Catálogo do Lab e páginas individuais
+- [x] Ilustrações dos projetos (até chegarem as imagens reais)
+- [x] Demo ao vivo do Little Universe (iframe isolado)
 
 ## Fase 5 — Internacionalização e refinamento · `v0.6.0`
 

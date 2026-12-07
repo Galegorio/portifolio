@@ -1,7 +1,7 @@
 // Real request/response pairs taken from TaskMindAPI's docs/API.md.
 export function ApiIllustration() {
   return (
-    <div aria-hidden="true" className="text-muted w-full font-mono text-[11px] leading-relaxed">
+    <div aria-hidden="true" className="w-full font-mono text-[11px] leading-relaxed text-muted">
       <p>
         <span className="text-foreground">POST</span> /api/tasks
       </p>

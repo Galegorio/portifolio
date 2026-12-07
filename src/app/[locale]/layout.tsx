@@ -9,6 +9,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { localeTags, routing } from "@/i18n/routing";
+import { localizedAlternates } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
 import "../globals.css";
 
@@ -41,15 +42,9 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
 
   return {
     metadataBase: new URL(siteConfig.url),
-    title: t("title"),
+    title: { default: t("title"), template: `%s — ${siteConfig.name}` },
     description: t("description"),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        ...Object.fromEntries(routing.locales.map((l) => [localeTags[l], `/${l}`])),
-        "x-default": `/${routing.defaultLocale}`,
-      },
-    },
+    alternates: localizedAlternates(locale),
   };
 }
 
@@ -65,7 +60,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="bg-background text-foreground flex min-h-full flex-col">
+      <body className="flex min-h-full flex-col bg-background text-foreground">
         <NextIntlClientProvider>
           <ThemeProvider>
             <SkipLink />

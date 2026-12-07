@@ -33,8 +33,8 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
   return (
     <article
       className={cn(
-        "group rounded-card border-border bg-surface shadow-surface relative flex flex-col overflow-hidden border",
-        "ease-out-soft hover:border-border-strong transition-[border-color,transform] duration-200",
+        "group relative flex flex-col overflow-hidden rounded-card border border-border bg-surface shadow-surface",
+        "transition-[border-color,transform] duration-200 ease-out-soft hover:border-border-strong",
         "focus-within:border-border-strong motion-safe:hover:-translate-y-0.5",
         variant === "wide" && "lg:flex-row",
         className,
@@ -42,12 +42,12 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
     >
       <div
         className={cn(
-          "border-border bg-foreground/[0.015] relative flex items-center justify-center border-b",
+          "relative flex items-center justify-center border-b border-border bg-foreground/[0.015]",
           visualByVariant[variant],
         )}
       >
         <ProjectIllustration kind={project.illustration} />
-        <span className="text-muted/80 absolute top-3 right-3 font-mono text-[10px] tracking-[0.14em] uppercase">
+        <span className="absolute top-3 right-3 font-mono text-[10px] tracking-[0.14em] text-muted/80 uppercase">
           {t("illustration")}
         </span>
       </div>
@@ -59,7 +59,7 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
           variant === "wide" && "lg:flex-1 lg:justify-center",
         )}
       >
-        <div className="text-muted flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs tracking-[0.12em] uppercase">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs tracking-[0.12em] text-muted uppercase">
           {isFeature ? <span className="text-foreground">{t("featured")}</span> : null}
           <span>{project.category[locale]}</span>
           {project.status === "in-development" ? <span>· {t("inDevelopment")}</span> : null}
@@ -74,28 +74,28 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
         >
           <Link
             href={href}
-            className="after:rounded-card focus-visible:after:outline-foreground outline-none after:absolute after:inset-0 focus-visible:after:outline-2 focus-visible:after:outline-offset-2"
+            className="outline-none after:absolute after:inset-0 after:rounded-card focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-foreground"
           >
             {project.title}
           </Link>
         </h3>
 
         <p
-          className={cn("text-muted text-pretty", isFeature ? "max-w-[46ch] text-base" : "text-sm")}
+          className={cn("text-pretty text-muted", isFeature ? "max-w-[46ch] text-base" : "text-sm")}
         >
           {project.summary[locale]}
         </p>
 
         {isFeature && project.highlight ? (
-          <p className="text-foreground/80 font-mono text-xs">{project.highlight[locale]}</p>
+          <p className="font-mono text-xs text-foreground/80">{project.highlight[locale]}</p>
         ) : null}
 
         <div className="mt-auto flex items-end justify-between gap-4 pt-2">
-          <p className="text-muted font-mono text-xs">{project.stack.join(" · ")}</p>
+          <p className="font-mono text-xs text-muted">{project.stack.join(" · ")}</p>
           <ArrowUpRight
             aria-hidden="true"
             strokeWidth={1.5}
-            className="text-muted group-hover:text-foreground size-4 shrink-0 transition-[color,transform] duration-200 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
+            className="size-4 shrink-0 text-muted transition-[color,transform] duration-200 group-hover:text-foreground motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5"
           />
         </div>
       </div>

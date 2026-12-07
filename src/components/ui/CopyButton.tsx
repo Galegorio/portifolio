@@ -35,7 +35,7 @@ export function CopyButton({ value, label, copiedLabel, className }: CopyButtonP
       onClick={copy}
       aria-label={label}
       className={cn(
-        "rounded-button text-muted hover:bg-foreground/5 hover:text-foreground relative z-10 inline-flex size-9 items-center justify-center transition-colors duration-200",
+        "relative z-10 inline-flex size-9 items-center justify-center rounded-button text-muted transition-colors duration-200 hover:bg-foreground/5 hover:text-foreground",
         className,
       )}
     >
