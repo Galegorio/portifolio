@@ -26,18 +26,82 @@
     "en": "English"
   },
   "Home": {
-    "location": "Embu das Artes, BR",
-    "available": "Open to opportunities",
-    "name": "Lailson Rodrigues",
-    "role": "Software Developer",
-    "placeholder": "[PLACEHOLDER: section content — Phase 3]"
+    "location": "Embu das Artes, São Paulo — Brazil",
+    "available": "Open to opportunities"
   },
-  "Sections": {
-    "about": "About",
-    "stack": "Stack",
-    "projects": "Projects",
-    "lab": "Lab",
-    "contact": "Contact"
+  "Hero": {
+    "name": "Lailson Rodrigues.",
+    "role": "Software Developer.",
+    "focus": "Backend · Python",
+    "intro": "I build software with a focus on backend, system architecture and software engineering. I like to understand the problem before choosing the solution.",
+    "ctaProjects": "Explore projects",
+    "ctaResume": "Résumé",
+    "resumeSoon": "coming soon"
+  },
+  "About": {
+    "label": "About",
+    "title": "A bit about me.",
+    "description": "My path, my interests and how I think about software.",
+    "p1": "I'm a software developer with a technical diploma in Systems Development from Etec, currently studying Systems Analysis and Development. My main interests are backend development, system architecture and software engineering.",
+    "p2": "I like to understand not only how a system works, but why it was built that way and how it could be better. I learn by building: hands-on projects where I explore architectural patterns, testing, system integration, automation and artificial intelligence.",
+    "p3": "I also use programming as a form of expression. Some of my projects don't solve any problem at all: they're simulations and experiments born out of curiosity, and they live in the Lab.",
+    "timelineTitle": "Path",
+    "education": "Education",
+    "experience": "Experience",
+    "philosophyLabel": "Engineering philosophy",
+    "philosophyTitle": "More than writing code.",
+    "philosophyIntro": "Good software starts with understanding the problem, not with picking the technology.",
+    "inPractice": "In practice"
+  },
+  "Stack": {
+    "label": "Stack",
+    "title": "Technologies and skills.",
+    "description": "The tools, knowledge and principles I use to build software.",
+    "core": "Core stack",
+    "coreHint": "What I use most in my projects",
+    "additional": "Additional",
+    "additionalHint": "Used in projects or coursework",
+    "learning": "Learning",
+    "learningHint": "Actively studying",
+    "practices": "Engineering practices",
+    "practicesHint": "Backed by my repositories"
+  },
+  "Projects": {
+    "label": "Projects",
+    "title": "From idea to implementation.",
+    "description": "Projects that show how I've grown technically and how I approach problems.",
+    "featured": "Main project",
+    "inDevelopment": "In development",
+    "viewProject": "View project",
+    "illustration": "Illustration",
+    "viewAll": "View all projects"
+  },
+  "Lab": {
+    "label": "Lab",
+    "title": "Beyond conventional code.",
+    "description": "A space for curiosity, creativity and experimentation through programming.",
+    "p1": "Not every project needs to solve a problem.",
+    "p2": "Sometimes programming is simply a way to explore an idea, satisfy a curiosity or make something I wish existed.",
+    "p3": "The Lab is where I experiment: small apps, simulations, interactive pieces and creative projects that don't have to serve a commercial or professional goal.",
+    "p4": "Here, curiosity is the starting point.",
+    "viewExperiment": "View experiment"
+  },
+  "Contact": {
+    "label": "Contact",
+    "title": "Shall we build something?",
+    "p1": "I'm open to job opportunities, collaborations and conversations about technology, software engineering and new ideas.",
+    "p2": "If you think we could make something interesting together, get in touch.",
+    "email": "Email",
+    "copy": "Copy email",
+    "copied": "Copied",
+    "resume": "Résumé",
+    "resumeSoon": "Coming soon",
+    "opensInNewTab": "(opens in a new tab)"
+  },
+  "Footer": {
+    "signature": "Understand before building.",
+    "location": "São Paulo, Brazil",
+    "backToTop": "Back to top"
   },
   "NotFound": {
     "title": "Page not found",

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Grain } from "@/components/effects/Grain";
+import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
@@ -72,6 +73,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             <main id="content" tabIndex={-1} className="flex flex-1 flex-col outline-none">
               {children}
             </main>
+            <Footer />
             <Grain />
           </ThemeProvider>
         </NextIntlClientProvider>

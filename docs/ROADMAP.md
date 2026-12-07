@@ -28,7 +28,7 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Validar a execução local (dev e produção)
 - [x] Integrar `feature/initial-setup` à `develop`
 
-## Fase 2 — Design System · `v0.3.0` · em revisão
+## Fase 2 — Design System · `v0.3.0` · ✅ concluída
 
 - [x] Tokens de design (cores, tipografia, espaçamento, raios, movimento) em `globals.css`
 - [x] Tema claro e escuro com next-themes, sem flash
@@ -38,14 +38,14 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] `ThemeToggle` e `LanguageSwitcher`
 - [x] Iluminação ambiente: `AmbientGlow`, `GridBackground`, grain
 
-## Fase 3 — Página inicial · `v0.4.0`
+## Fase 3 — Página inicial · `v0.4.0` · em revisão
 
-- [ ] Hero
-- [ ] Sobre, com formação e experiência
-- [ ] Stack (Principal · Complementares · Estudando · Práticas)
-- [ ] Bento Grid de projetos
-- [ ] Lab
-- [ ] Contato e rodapé
+- [x] Hero
+- [x] Sobre, com formação e experiência
+- [x] Stack (Principal · Complementares · Estudando · Práticas)
+- [x] Bento Grid de projetos
+- [x] Lab
+- [x] Contato e rodapé
 
 ## Fase 4 — Páginas internas · `v0.5.0`
 
