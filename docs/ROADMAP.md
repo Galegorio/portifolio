@@ -76,8 +76,8 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 
 ## Fase 7 — Publicação · `v1.0.0`
 
-- [ ] Publicar na Vercel
-- [ ] Vincular o domínio e validar o HTTPS
+- [x] Publicar na Vercel
+- [x] Vincular o domínio e validar o HTTPS (`lailsonroodrigues.dev`, `www` redireciona)
 - [ ] Testar em produção
 - [ ] Publicar a release `v1.0.0`
 

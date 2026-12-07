@@ -168,7 +168,7 @@ A tipagem forte garante que todo projeto tenha conteúdo nos dois idiomas, que s
 ## 10. Publicação
 
 ```
-VS Code → GitHub (feature/* → develop → main) → GitHub Actions (validação) → Vercel (build e deploy) → lailsonrodrigues.dev
+VS Code → GitHub (feature/* → develop → main) → GitHub Actions (validação) → Vercel (build e deploy) → lailsonroodrigues.dev
 ```
 
 | Recurso | Custo |

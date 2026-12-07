@@ -1,4 +1,4 @@
-# CLAUDE.md — Portfolio (lailsonrodrigues.dev)
+# CLAUDE.md — Portfolio (lailsonroodrigues.dev)
 
 Instruções persistentes para o Claude Code neste repositório. Leia este arquivo e os documentos de `docs/` antes de propor ou alterar qualquer coisa.
 
@@ -8,7 +8,7 @@ Instruções persistentes para o Claude Code neste repositório. Leia este arqui
 
 Portfólio pessoal e profissional de **Lailson Rodrigues**. O site é bilíngue (PT-BR e EN), estático, com tema claro e escuro.
 
-- Domínio: `lailsonrodrigues.dev`. Repositório: `Galegorio/portfolio`. Meta de lançamento: `v1.0.0`.
+- Domínio: `lailsonroodrigues.dev`. Repositório: `Galegorio/portifolio`. Meta de lançamento: `v1.0.0`.
 - Conceito visual: **Minimalismo Interativo**. Filosofia: _"Minimalista na aparência, sofisticado na execução."_
 - O próprio portfólio é um projeto de engenharia e deve refletir boas práticas de arquitetura, acessibilidade e performance.
 

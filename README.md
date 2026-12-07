@@ -2,7 +2,7 @@
 
 Meu portfólio pessoal de desenvolvimento de software, criado para apresentar minha trajetória, competências técnicas, projetos e experiências.
 
-🌐 [lailsonrodrigues.dev](https://lailsonrodrigues.dev) _(em breve)_
+🌐 [lailsonroodrigues.dev](https://lailsonroodrigues.dev)
 
 ## Objetivo
 

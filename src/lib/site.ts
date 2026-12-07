@@ -1,4 +1,4 @@
 export const siteConfig = {
   name: "Lailson Rodrigues",
-  url: "https://lailsonrodrigues.dev",
+  url: "https://lailsonroodrigues.dev",
 } as const;

@@ -4,8 +4,8 @@
 | --- | --- |
 | Projeto | Portfolio |
 | Autor | Lailson Rodrigues |
-| Domínio | `lailsonrodrigues.dev` |
-| Repositório | `Galegorio/portfolio` |
+| Domínio | `lailsonroodrigues.dev` |
+| Repositório | `Galegorio/portifolio` |
 | Versão de lançamento | `v1.0.0` |
 | Referência | `diogopereira.dev/pt` (inspiração de qualidade e organização; não copiar identidade, código ou composição) |
 | Última revisão | 2026-12-07 |
@@ -146,7 +146,7 @@ Tecnologias muito específicas (`heapq`, uvicorn, Expo, PyInstaller etc.) aparec
 | **NutrIA** | IA · Mobile (TCC Etec) | React Native, JavaScript, Firebase, API do Gemini | [Vanguardevs/nutrIA](https://github.com/Vanguardevs/nutrIA) (repositório da equipe) | — |
 | **Little Universe** | Lab | HTML, CSS, JavaScript (arquivo único) | [Galegorio/ProgramasTedio](https://github.com/Galegorio/ProgramasTedio) | Demo ao vivo na página do Lab |
 | **GatoDesktop** | Lab | Python, Tkinter, PyInstaller | [Galegorio/ProgramasTedio](https://github.com/Galegorio/ProgramasTedio) | — |
-| **Portfolio** | Frontend | Next.js, React, TypeScript, Tailwind, next-intl | `Galegorio/portfolio` | Entra no catálogo depois da v1.0 |
+| **Portfolio** | Frontend | Next.js, React, TypeScript, Tailwind, next-intl | `Galegorio/portifolio` | Entra no catálogo depois da v1.0 |
 
 **Fatos confirmados por projeto:**
 
