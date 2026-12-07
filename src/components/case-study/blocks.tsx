@@ -45,7 +45,13 @@ export function TitledList({ items }: { items: { title: string; body: string }[]
 
 export function Diagram({ label, children }: { label: string; children: string }) {
   return (
-    <figure className="overflow-x-auto rounded-card border border-border bg-surface p-6 shadow-surface">
+    // Focusable so keyboard users can scroll the diagram on narrow screens.
+    <figure
+      tabIndex={0}
+      role="region"
+      aria-label={label}
+      className="overflow-x-auto rounded-card border border-border bg-surface p-6 shadow-surface"
+    >
       <pre
         role="img"
         aria-label={label}

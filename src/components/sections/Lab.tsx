@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { SpotlightGroup } from "@/components/effects/SpotlightGroup";
 import { Container } from "@/components/ui/Container";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -21,7 +22,7 @@ export function Lab() {
         />
 
         <div className="grid gap-12 lg:grid-cols-12">
-          <div className="flex flex-col gap-5 lg:col-span-4">
+          <div data-reveal className="flex flex-col gap-5 lg:col-span-4">
             <p className="text-2xl leading-snug font-medium tracking-[-0.02em] text-balance">
               {t("p1")}
             </p>
@@ -41,11 +42,17 @@ export function Lab() {
             </Link>
           </div>
 
-          <div className="grid gap-4 sm:grid-cols-2 lg:col-span-8">
-            {labProjects.map((project) => (
-              <ProjectCard key={project.slug} project={project} variant="lab" />
+          <SpotlightGroup className="grid gap-4 sm:grid-cols-2 lg:col-span-8">
+            {labProjects.map((project, i) => (
+              <div
+                key={project.slug}
+                data-reveal
+                style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
+              >
+                <ProjectCard project={project} variant="lab" className="h-full" />
+              </div>
             ))}
-          </div>
+          </SpotlightGroup>
         </div>
       </Container>
     </section>

@@ -52,7 +52,7 @@ npm run dev        # http://localhost:3000
 
 ## Status
 
-🚧 Em desenvolvimento: Fase 2 (Design System).
+🚧 Em desenvolvimento: Fase 5 (refinamento). Falta publicar o currículo e revisar o inglês.
 
 ## Autor
 

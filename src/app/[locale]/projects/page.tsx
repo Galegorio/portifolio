@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { use } from "react";
+import { SpotlightGroup } from "@/components/effects/SpotlightGroup";
 import { Container } from "@/components/ui/Container";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -39,11 +40,17 @@ export default function ProjectsPage({ params }: PageProps<"/[locale]/projects">
           title={t("title")}
           description={t("description")}
         />
-        <div className="grid gap-4 md:grid-cols-2">
-          {featuredProjects.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
+        <SpotlightGroup className="grid gap-4 md:grid-cols-2">
+          {featuredProjects.map((project, i) => (
+            <div
+              key={project.slug}
+              data-reveal
+              style={{ "--reveal-delay": `${(i % 2) * 80}ms` } as React.CSSProperties}
+            >
+              <ProjectCard project={project} className="h-full" />
+            </div>
           ))}
-        </div>
+        </SpotlightGroup>
       </Container>
     </div>
   );

@@ -42,7 +42,7 @@ export function Stack() {
           description={t("description")}
         />
 
-        <div>
+        <div data-reveal>
           <TierHeader index="01" title={t("core")} hint={t("coreHint")} />
           <ul className="flex flex-wrap gap-x-8 gap-y-2">
             {core.items.map((item) => (
@@ -53,7 +53,7 @@ export function Stack() {
           </ul>
         </div>
 
-        <div className="grid gap-12 border-t border-border pt-12 md:grid-cols-2">
+        <div data-reveal className="grid gap-12 border-t border-border pt-12 md:grid-cols-2">
           {[
             { tier: additional, index: "02" },
             { tier: learning, index: "03" },
@@ -77,7 +77,7 @@ export function Stack() {
           ))}
         </div>
 
-        <div className="border-t border-border pt-12">
+        <div data-reveal className="border-t border-border pt-12">
           <div className="mb-6 flex flex-col gap-1">
             <h3 className="font-mono text-xs tracking-[0.16em] uppercase">
               <span className="text-muted">04 — </span>

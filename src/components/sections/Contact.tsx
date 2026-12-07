@@ -23,13 +23,17 @@ export function Contact() {
       className="border-t border-border py-24 md:py-32"
     >
       <Container className="grid gap-14 lg:grid-cols-12">
-        <div className="flex flex-col gap-6 lg:col-span-6">
+        <div data-reveal className="flex flex-col gap-6 lg:col-span-6">
           <SectionHeading id="contact-title" index="05" label={t("label")} title={t("title")} />
           <p className="max-w-[48ch] text-lg leading-relaxed text-pretty text-muted">{t("p1")}</p>
           <p className="max-w-[48ch] text-muted">{t("p2")}</p>
         </div>
 
-        <ul className="flex flex-col self-end border-t border-border lg:col-span-6">
+        <ul
+          data-reveal
+          style={{ "--reveal-delay": "120ms" } as React.CSSProperties}
+          className="flex flex-col self-end border-t border-border lg:col-span-6"
+        >
           <li className={rowClass}>
             <a
               href={`mailto:${profile.email}`}

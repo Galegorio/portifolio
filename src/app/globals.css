@@ -145,3 +145,85 @@
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
 }
+
+/* ==========================================================================
+   Reveal on scroll — hidden only when scripting is on and motion is allowed,
+   so content never disappears without JavaScript (see RevealObserver).
+   ========================================================================== */
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  [data-reveal] {
+    transition:
+      opacity 600ms var(--ease-out-soft),
+      transform 600ms var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+}
+
+/* ==========================================================================
+   Cursor spotlight + border glow — fine pointers only (see SpotlightGroup).
+   ========================================================================== */
+
+:root {
+  --spot-fill: rgb(0 0 0 / 0.035);
+  --spot-border: rgb(0 0 0 / 0.28);
+}
+
+.dark {
+  --spot-fill: rgb(255 255 255 / 0.06);
+  --spot-border: rgb(255 255 255 / 0.4);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .spotlight-card::before,
+  .spotlight-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 250ms var(--ease-out-soft);
+  }
+
+  /* Soft light under the cursor. */
+  .spotlight-card::before {
+    background: radial-gradient(
+      420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      var(--spot-fill),
+      transparent 60%
+    );
+  }
+
+  /* 1px border that lights up near the cursor. */
+  .spotlight-card::after {
+    padding: 1px;
+    background: radial-gradient(
+      260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      var(--spot-border),
+      transparent 70%
+    );
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+
+  .spotlight-card[data-spot-active]::before,
+  .spotlight-card[data-spot-active]::after {
+    opacity: 1;
+  }
+}
+
+/* Touch screens: a faint static glow instead of the cursor light. */
+@media (hover: none) {
+  .spotlight-card {
+    background-image: radial-gradient(ellipse 80% 60% at 50% 0%, var(--spot-fill), transparent 70%);
+  }
+}

@@ -21,7 +21,7 @@ export function SectionHeading({
   className,
 }: SectionHeadingProps) {
   return (
-    <header className={cn("flex flex-col gap-4", className)}>
+    <header data-reveal className={cn("flex flex-col gap-4", className)}>
       <p className="flex items-center gap-3 font-mono text-xs tracking-[0.18em] text-muted uppercase">
         <span>{index}</span>
         <span aria-hidden="true" className="h-px w-8 bg-border-strong" />

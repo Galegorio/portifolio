@@ -33,7 +33,7 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
   return (
     <article
       className={cn(
-        "group relative flex flex-col overflow-hidden rounded-card border border-border bg-surface shadow-surface",
+        "spotlight-card group relative flex flex-col overflow-hidden rounded-card border border-border bg-surface shadow-surface",
         "transition-[border-color,transform] duration-200 ease-out-soft hover:border-border-strong",
         "focus-within:border-border-strong motion-safe:hover:-translate-y-0.5",
         variant === "wide" && "lg:flex-row",

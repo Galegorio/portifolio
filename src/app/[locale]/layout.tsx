@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Grain } from "@/components/effects/Grain";
+import { RevealObserver } from "@/components/effects/RevealObserver";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
@@ -70,6 +71,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
             </main>
             <Footer />
             <Grain />
+            <RevealObserver />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

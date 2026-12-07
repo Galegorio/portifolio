@@ -24,13 +24,20 @@ export function About() {
         />
 
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-12">
-          <div className="flex flex-col gap-5 text-lg leading-relaxed text-pretty lg:col-span-7">
+          <div
+            data-reveal
+            className="flex flex-col gap-5 text-lg leading-relaxed text-pretty lg:col-span-7"
+          >
             <p>{t("p1")}</p>
             <p className="text-muted">{t("p2")}</p>
             <p className="text-muted">{t("p3")}</p>
           </div>
 
-          <div className="lg:col-span-5 lg:pl-8">
+          <div
+            data-reveal
+            className="lg:col-span-5 lg:pl-8"
+            style={{ "--reveal-delay": "120ms" } as React.CSSProperties}
+          >
             <h3 className="mb-6 font-mono text-xs tracking-[0.16em] text-muted uppercase">
               {t("timelineTitle")}
             </h3>
@@ -64,7 +71,7 @@ export function About() {
         </div>
 
         <div className="flex flex-col gap-10">
-          <div className="flex flex-col gap-3">
+          <div data-reveal className="flex flex-col gap-3">
             <p className="font-mono text-xs tracking-[0.16em] text-muted uppercase">
               {t("philosophyLabel")}
             </p>
@@ -76,7 +83,12 @@ export function About() {
 
           <ul className="grid gap-px overflow-hidden rounded-card border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
             {principles.map((principle, i) => (
-              <li key={principle.title.en} className="flex flex-col gap-3 bg-background p-6">
+              <li
+                key={principle.title.en}
+                data-reveal
+                style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
+                className="flex flex-col gap-3 bg-background p-6"
+              >
                 <span className="font-mono text-xs text-muted">
                   {String(i + 1).padStart(2, "0")}
                 </span>

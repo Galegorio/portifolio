@@ -47,7 +47,7 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Lab
 - [x] Contato e rodapé
 
-## Fase 4 — Páginas internas · `v0.5.0` · em revisão
+## Fase 4 — Páginas internas · `v0.5.0` · ✅ concluída
 
 - [x] Modelo de dados tipado (`src/data/`)
 - [x] Catálogo de projetos e páginas de estudo de caso
@@ -55,13 +55,14 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Ilustrações dos projetos (até chegarem as imagens reais)
 - [x] Demo ao vivo do Little Universe (iframe isolado)
 
-## Fase 5 — Internacionalização e refinamento · `v0.6.0`
+## Fase 5 — Internacionalização e refinamento · `v0.6.0` · em andamento
 
-- [ ] Traduções completas (revisão humana do inglês antes do lançamento)
-- [ ] Animações de entrada
-- [ ] Cursor Spotlight e Border Glow
+- [x] Traduções completas
+- [ ] Revisão humana do inglês antes do lançamento
+- [x] Animações de entrada (reveal com IntersectionObserver, respeita `prefers-reduced-motion`)
+- [x] Cursor Spotlight e Border Glow (só em ponteiro fino; brilho estático no toque)
 - [ ] Currículo público (sem telefone) e links profissionais
-- [ ] Revisão de responsividade
+- [x] Revisão de responsividade (390, 768 e 1440 px, temas claro e escuro)
 
 ## Fase 6 — Qualidade · `v0.9.0`
 

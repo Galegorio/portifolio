@@ -148,7 +148,7 @@ export default async function ProjectPage({ params }: PageProps<"/[locale]/proje
               items={sections.map(({ id, title }) => ({ id, title }))}
             />
           </div>
-          <div className="flex flex-col gap-16 lg:col-span-9">
+          <div className="flex min-w-0 flex-col gap-16 lg:col-span-9">
             {sections.map((section, i) => (
               <Section key={section.id} id={section.id} index={i + 1} title={section.title}>
                 {section.content}

@@ -1,3 +1,4 @@
+import { SpotlightGroup } from "@/components/effects/SpotlightGroup";
 import { ProjectCard, type ProjectCardVariant } from "@/components/ui/ProjectCard";
 import type { Project } from "@/types/content";
 
@@ -14,21 +15,23 @@ const layout: Record<string, { variant: ProjectCardVariant; className: string }>
 
 export function BentoGrid({ projects }: { projects: Project[] }) {
   return (
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-6 lg:grid-cols-12">
-      {projects.map((project) => {
+    <SpotlightGroup className="grid grid-cols-1 gap-4 md:grid-cols-6 lg:grid-cols-12">
+      {projects.map((project, i) => {
         const config = layout[project.slug] ?? {
           variant: "standard",
           className: "md:col-span-3 lg:col-span-4",
         };
         return (
-          <ProjectCard
+          <div
             key={project.slug}
-            project={project}
-            variant={config.variant}
+            data-reveal
+            style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
             className={config.className}
-          />
+          >
+            <ProjectCard project={project} variant={config.variant} className="h-full" />
+          </div>
         );
       })}
-    </div>
+    </SpotlightGroup>
   );
 }

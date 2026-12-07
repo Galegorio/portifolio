@@ -100,7 +100,7 @@ export default async function ExperimentPage({ params }: PageProps<"/[locale]/la
           )}
 
           <div className="grid gap-16 lg:grid-cols-12">
-            <div className="flex flex-col gap-16 lg:col-span-8">
+            <div className="flex min-w-0 flex-col gap-16 lg:col-span-8">
               <Section id="about" index={++index} title={t("about")}>
                 <Prose strong>{study.about[locale]}</Prose>
               </Section>
