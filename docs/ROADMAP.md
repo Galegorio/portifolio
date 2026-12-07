@@ -13,7 +13,7 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Definir layout e navegação
 - [x] Confirmar os requisitos da versão 1.0
 
-## Fase 1 — Documentação e inicialização · `v0.2.0` · em andamento
+## Fase 1 — Documentação e inicialização · `v0.2.0` · ✅ concluída
 
 - [x] Criar os quatro documentos oficiais
 - [x] Preencher e revisar a documentação
@@ -26,17 +26,17 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [x] Preparar a internacionalização (rotas `/pt` e `/en`, detecção, cookie, hreflang)
 - [x] Organizar a arquitetura e criar o `CLAUDE.md`
 - [x] Validar a execução local (dev e produção)
-- [ ] Integrar `feature/initial-setup` à `develop` (aguarda autorização)
+- [x] Integrar `feature/initial-setup` à `develop`
 
-## Fase 2 — Design System · `v0.3.0`
+## Fase 2 — Design System · `v0.3.0` · em revisão
 
-- [ ] Tokens de design (cores, tipografia, espaçamento, raios, movimento) em `globals.css`
-- [ ] Tema claro e escuro com next-themes, sem flash
-- [ ] Componentes base: `Container`, `SectionHeading`, `Button`, `Card`, `Badge`
-- [ ] `Navbar` (fixa, estado de scroll, seção ativa)
-- [ ] `MobileMenu` (foco preso, Esc, retorno de foco)
-- [ ] `ThemeToggle` e `LanguageSwitcher`
-- [ ] Iluminação ambiente: `AmbientGlow`, `GridBackground`, grain
+- [x] Tokens de design (cores, tipografia, espaçamento, raios, movimento) em `globals.css`
+- [x] Tema claro e escuro com next-themes, sem flash
+- [x] Componentes base: `Container`, `SectionHeading`, `Button`, `Card`, `Badge`
+- [x] `Navbar` (fixa, estado de scroll, seção ativa)
+- [x] `MobileMenu` (foco preso, Esc, retorno de foco)
+- [x] `ThemeToggle` e `LanguageSwitcher`
+- [x] Iluminação ambiente: `AmbientGlow`, `GridBackground`, grain
 
 ## Fase 3 — Página inicial · `v0.4.0`
 

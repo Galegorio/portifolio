@@ -3,9 +3,41 @@
     "title": "Lailson Rodrigues — Desenvolvedor de Software",
     "description": "Portfólio de Lailson Rodrigues, desenvolvedor de software com foco em backend, APIs e arquitetura de sistemas."
   },
+  "Nav": {
+    "label": "Navegação principal",
+    "home": "Lailson Rodrigues — início",
+    "skipToContent": "Pular para o conteúdo",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "lab": "Lab",
+    "contact": "Contato",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "menu": "Menu"
+  },
+  "Theme": {
+    "toLight": "Ativar tema claro",
+    "toDark": "Ativar tema escuro"
+  },
+  "Language": {
+    "label": "Idioma",
+    "switchTo": "Mudar idioma para {language}",
+    "pt": "Português",
+    "en": "English"
+  },
   "Home": {
+    "location": "Embu das Artes, BR",
+    "available": "Disponível para oportunidades",
     "name": "Lailson Rodrigues",
-    "status": "lailsonrodrigues.dev — em construção"
+    "role": "Desenvolvedor de Software",
+    "placeholder": "[PLACEHOLDER: conteúdo da seção — Fase 3]"
+  },
+  "Sections": {
+    "about": "Sobre",
+    "stack": "Stack",
+    "projects": "Projetos",
+    "lab": "Lab",
+    "contact": "Contato"
   },
   "NotFound": {
     "title": "Página não encontrada",
