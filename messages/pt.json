@@ -1,0 +1,15 @@
+{
+  "Metadata": {
+    "title": "Lailson Rodrigues — Desenvolvedor de Software",
+    "description": "Portfólio de Lailson Rodrigues, desenvolvedor de software com foco em backend, APIs e arquitetura de sistemas."
+  },
+  "Home": {
+    "name": "Lailson Rodrigues",
+    "status": "lailsonrodrigues.dev — em construção"
+  },
+  "NotFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço acessado não existe ou foi movido.",
+    "back": "Voltar ao início"
+  }
+}

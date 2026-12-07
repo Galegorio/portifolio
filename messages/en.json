@@ -1,0 +1,15 @@
+{
+  "Metadata": {
+    "title": "Lailson Rodrigues — Software Developer",
+    "description": "Portfolio of Lailson Rodrigues, a software developer focused on backend, APIs and system architecture."
+  },
+  "Home": {
+    "name": "Lailson Rodrigues",
+    "status": "lailsonrodrigues.dev — under construction"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to home"
+  }
+}
