@@ -142,9 +142,9 @@ Tecnologias muito específicas (`heapq`, uvicorn, Expo, PyInstaller etc.) aparec
 | --- | --- | --- | --- | --- |
 | **TaskMind Logistics** | Backend · Logística | Python (núcleo só com a biblioteca padrão), FastAPI (opcional), SQLite, pytest, GitHub Actions | [Galegorio/TaskMindLogistics](https://github.com/Galegorio/TaskMindLogistics) (MIT) | **Principal** |
 | **TaskMind API** | Backend · Automação | Java 17, Spring Boot 3.3, Maven, JUnit | [Galegorio/TaskMindAPI](https://github.com/Galegorio/TaskMindAPI) | Em desenvolvimento |
-| **Sistema Eleitoral** | Sistemas desktop | Python, Tkinter, SQLite | [Galegorio/sistema-eleitoral](https://github.com/Galegorio/sistema-eleitoral) | — |
+| **Sistema Eleitoral** | Sistemas desktop | Python, Tkinter, SQLite | [Galegorio/sistema-eleitoral](https://github.com/Galegorio/sistema-eleitoral) | Em desenvolvimento (refinamento); simulação educacional |
 | **NutrIA** | IA · Mobile (TCC Etec) | React Native, JavaScript, Firebase, API do Gemini | [Vanguardevs/nutrIA](https://github.com/Vanguardevs/nutrIA) (repositório da equipe) | — |
-| **Little Universe** | Lab | HTML, CSS, JavaScript (arquivo único) | [Galegorio/ProgramasTedio](https://github.com/Galegorio/ProgramasTedio) | Candidato a demo ao vivo |
+| **Little Universe** | Lab | HTML, CSS, JavaScript (arquivo único) | [Galegorio/ProgramasTedio](https://github.com/Galegorio/ProgramasTedio) | Demo ao vivo na página do Lab |
 | **GatoDesktop** | Lab | Python, Tkinter, PyInstaller | [Galegorio/ProgramasTedio](https://github.com/Galegorio/ProgramasTedio) | — |
 | **Portfolio** | Frontend | Next.js, React, TypeScript, Tailwind, next-intl | `Galegorio/portfolio` | Entra no catálogo depois da v1.0 |
 
@@ -193,4 +193,4 @@ Terminal interativo, integração dinâmica com o GitHub, diagramas interativos 
 | Imagens reais dos projetos | Pendente. Até lá, ilustrações rotuladas |
 | Currículo público (PT e EN) | Pendente. É necessária uma versão sem telefone |
 | Revisão das traduções em inglês | Revisão humana antes do lançamento |
-| Demo ao vivo do Little Universe | A decidir na Fase 4 |
+| Demo ao vivo do Little Universe | ✅ Aprovada e implementada (cópia em `public/demos/`) |

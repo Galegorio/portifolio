@@ -1,26 +1,229 @@
 @import "tailwindcss";
 
+/* Dark mode is driven by the `.dark` class that next-themes sets on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   Design tokens (see docs/DESIGN.md)
+   ========================================================================== */
+
 :root {
-  --background: #ffffff;
+  /* Light — "paper under daylight" */
+  --background: #fafafa;
+  --surface: #ffffff;
+  --border: #e0e0e0;
+  --border-strong: #c8c8c8;
+  --muted: #6b6b6b;
   --foreground: #171717;
+  --shadow: #d4d4d4;
+  --status: #15803d;
+
+  /* Lighting */
+  --glow-color: 255 255 255;
+  --glow-strength: 1;
+  --grid-line: rgb(0 0 0 / 0.06);
+  --grain-opacity: 0.025;
+  --surface-shadow: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px var(--shadow);
+
+  color-scheme: light;
+}
+
+.dark {
+  /* Dark — "studio light" */
+  --background: #101010;
+  --surface: #191919;
+  --border: #303030;
+  --border-strong: #454545;
+  --muted: #a3a3a3;
+  --foreground: #f5f5f5;
+  --shadow: #000000;
+  --status: #4ade80;
+
+  --glow-color: 255 255 255;
+  --glow-strength: 0.09;
+  --grid-line: rgb(255 255 255 / 0.05);
+  --grain-opacity: 0.035;
+  --surface-shadow: 0 0 0 1px rgb(255 255 255 / 0.02), 0 16px 40px -24px rgb(0 0 0 / 0.8);
+
+  color-scheme: dark;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-muted: var(--muted);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-status: var(--status);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-card: 16px;
+  --radius-button: 8px;
+
+  --container-content: 1200px;
+  --spacing-nav: 64px;
+
+  --ease-out-soft: cubic-bezier(0.2, 0, 0, 1);
+
+  --shadow-surface: var(--surface-shadow);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+  html {
+    scroll-padding-top: calc(var(--spacing-nav) + 24px);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--foreground);
+    color: var(--background);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--foreground);
+    outline-offset: 3px;
+    border-radius: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), system-ui, sans-serif;
+/* ==========================================================================
+   Lighting effects — pure CSS, decorative only (aria-hidden in markup)
+   ========================================================================== */
+
+@layer components {
+  /* Diffuse light falling from above the content. */
+  .ambient-glow {
+    pointer-events: none;
+    background:
+      radial-gradient(
+        ellipse 55% 45% at 50% -8%,
+        rgb(var(--glow-color) / calc(var(--glow-strength) * 1)),
+        transparent 70%
+      ),
+      radial-gradient(
+        ellipse 30% 25% at 50% -2%,
+        rgb(var(--glow-color) / calc(var(--glow-strength) * 0.8)),
+        transparent 75%
+      );
+  }
+
+  /* Geometric grid, revealed only where the light falls. */
+  .grid-background {
+    pointer-events: none;
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 64px 64px;
+    background-position: center top;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 20%, transparent 75%);
+  }
+
+  /* Static film grain to avoid flat backgrounds. */
+  .grain {
+    pointer-events: none;
+    opacity: var(--grain-opacity);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* ==========================================================================
+   Reveal on scroll — hidden only when scripting is on and motion is allowed,
+   so content never disappears without JavaScript (see RevealObserver).
+   ========================================================================== */
+
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  [data-reveal] {
+    transition:
+      opacity 600ms var(--ease-out-soft),
+      transform 600ms var(--ease-out-soft);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+}
+
+/* ==========================================================================
+   Cursor spotlight + border glow — fine pointers only (see SpotlightGroup).
+   ========================================================================== */
+
+:root {
+  --spot-fill: rgb(0 0 0 / 0.035);
+  --spot-border: rgb(0 0 0 / 0.28);
+}
+
+.dark {
+  --spot-fill: rgb(255 255 255 / 0.06);
+  --spot-border: rgb(255 255 255 / 0.4);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .spotlight-card::before,
+  .spotlight-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 250ms var(--ease-out-soft);
+  }
+
+  /* Soft light under the cursor. */
+  .spotlight-card::before {
+    background: radial-gradient(
+      420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      var(--spot-fill),
+      transparent 60%
+    );
+  }
+
+  /* 1px border that lights up near the cursor. */
+  .spotlight-card::after {
+    padding: 1px;
+    background: radial-gradient(
+      260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      var(--spot-border),
+      transparent 70%
+    );
+    mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    mask-composite: exclude;
+  }
+
+  .spotlight-card[data-spot-active]::before,
+  .spotlight-card[data-spot-active]::after {
+    opacity: 1;
+  }
+}
+
+/* Touch screens: a faint static glow instead of the cursor light. */
+@media (hover: none) {
+  .spotlight-card {
+    background-image: radial-gradient(ellipse 80% 60% at 50% 0%, var(--spot-fill), transparent 70%);
+  }
 }

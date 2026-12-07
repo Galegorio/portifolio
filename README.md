@@ -2,6 +2,8 @@
 
 Meu portfólio pessoal de desenvolvimento de software, criado para apresentar minha trajetória, competências técnicas, projetos e experiências.
 
+🌐 [lailsonrodrigues.dev](https://lailsonrodrigues.dev) _(em breve)_
+
 ## Objetivo
 
 Construir uma plataforma moderna, interativa e responsiva que represente minha identidade como desenvolvedor, com foco em backend, arquitetura de software e desenvolvimento de sistemas.
@@ -18,12 +20,42 @@ Construir uma plataforma moderna, interativa e responsiva que represente minha i
 - Layout responsivo.
 - Contatos e download do currículo.
 
+## Stack
+
+Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · next-intl · next-themes · Motion · Lucide · Geist
+
+## Executando localmente
+
+Requisitos: Node.js 24+ e npm.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
+
+| Comando                | Descrição                   |
+| ---------------------- | --------------------------- |
+| `npm run dev`          | Servidor de desenvolvimento |
+| `npm run build`        | Build de produção           |
+| `npm start`            | Executa o build de produção |
+| `npm run lint`         | ESLint                      |
+| `npm run typecheck`    | Verificação de tipos        |
+| `npm run format`       | Formata o código (Prettier) |
+| `npm run format:check` | Verifica a formatação       |
+
+## Documentação
+
+- [Planejamento](docs/PLANNING.md): objetivos, requisitos e conteúdo
+- [Design](docs/DESIGN.md): identidade visual e Design System
+- [Arquitetura](docs/ARCHITECTURE.md): stack, estrutura e decisões técnicas
+- [Roadmap](docs/ROADMAP.md): fases e progresso
+
 ## Status
 
-🚧 Em planejamento e desenvolvimento inicial.
+🚧 Em desenvolvimento: Fase 5 (refinamento). Falta publicar o currículo e revisar o inglês.
 
 ## Autor
 
 **Lailson Rodrigues**
 
-[GitHub](https://github.com/Galegorio)
+[GitHub](https://github.com/Galegorio) · [LinkedIn](https://www.linkedin.com/in/lailson-rodrigues-59b569252/)

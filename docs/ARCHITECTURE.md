@@ -54,6 +54,7 @@ portfolio/
 │   ├── pt.json                       textos de interface (fonte da tipagem)
 │   └── en.json
 ├── public/
+│   ├── demos/little-universe.html    demo isolada do Lab (cópia do repositório ProgramasTedio)
 │   ├── images/ projects/ resume/     * conforme houver material
 ├── src/
 │   ├── app/
@@ -62,15 +63,15 @@ portfolio/
 │   │   │   ├── page.tsx              Home
 │   │   │   ├── not-found.tsx         404 localizada
 │   │   │   ├── [...rest]/page.tsx    captura rotas inexistentes → notFound()
-│   │   │   ├── projects/             * page.tsx · [slug]/page.tsx
-│   │   │   └── lab/                  * page.tsx · [slug]/page.tsx
+│   │   │   ├── projects/             catálogo · [slug]/ estudo de caso
+│   │   │   └── lab/                  catálogo · [slug]/ experimento
 │   │   ├── globals.css               tokens de design e efeitos
 │   │   ├── favicon.ico
 │   │   ├── sitemap.ts                * Fase 6
 │   │   └── robots.ts                 * Fase 6
-│   ├── components/                   * ui · layout · sections · effects · providers
-│   ├── data/                         * projects.ts · lab.ts · profile.ts · stack.ts
-│   ├── hooks/                        *
+│   ├── components/                   ui · layout · sections · effects · providers · illustrations · case-study
+│   ├── data/                         projects · case-studies · lab-studies · profile · timeline · principles · stack · navigation
+│   ├── hooks/                        useScrolled · useActiveSection · useMounted
 │   ├── i18n/
 │   │   ├── routing.ts                locales, padrão, cookie
 │   │   ├── request.ts                carrega as mensagens por requisição
@@ -160,6 +161,9 @@ A tipagem forte garante que todo projeto tenha conteúdo nos dois idiomas, que s
 | 006 | **Slugs iguais nos dois idiomas** | Simplifica hreflang, links e manutenção |
 | 007 | **Ilustrações SVG rotuladas no lugar de imagens ausentes** | Regra de veracidade: nada de screenshots falsas |
 | 008 | **`AGENTS.md` mantido e importado pelo `CLAUDE.md`** | Ele é gerado e recriado pelo `next dev`, então apagar não adianta |
+| 009 | **Estudos de caso em `src/data/case-studies.ts`, com todas as afirmações vindas do README e do código de cada repositório** | Regra de veracidade. As seções sem conteúdo real são omitidas automaticamente |
+| 010 | **Little Universe em `<iframe sandbox="allow-scripts">`, sem `allow-same-origin`** | O experimento roda isolado do site (origem opaca), sem acesso a cookies nem ao DOM do portfólio. O arquivo foi revisado antes de ser publicado. Ele carrega a fonte Pixelify Sans do Google Fonts, a única requisição externa. Ao atualizar o experimento, é preciso copiar o arquivo de novo |
+| 011 | **`tailwindStylesheet` no `.prettierrc`** | Sem ele, o plugin do Prettier não conhece os tokens personalizados e ordena as classes errado |
 
 ## 10. Publicação
 

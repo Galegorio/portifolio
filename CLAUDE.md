@@ -38,6 +38,22 @@ Quando uma decisão relevante mudar, atualize o documento correspondente no mesm
 - Quando faltar material real, use **placeholders claramente identificados**, como `[PLACEHOLDER: …]` no conteúdo ou ilustrações abstratas rotuladas como tal. Nunca use screenshots falsas.
 - Na Tech Stack, diferencie **"usado em projetos"** de **"estudando"**. Não use barras de progresso nem porcentagens.
 
+## Tom de voz (todo conteúdo do site)
+
+| Característica  | Definição                                                                                                      |
+| --------------- | -------------------------------------------------------------------------------------------------------------- |
+| Tom             | Profissional, natural e pessoal                                                                                |
+| Pessoa          | Primeira pessoa                                                                                                |
+| Formalidade     | Moderada                                                                                                       |
+| Linguagem       | Clara e objetiva, com frases curtas                                                                            |
+| Personalidade   | Curiosa, analítica e criativa                                                                                  |
+| Autopromoção    | Moderada. Afirmações sustentadas por evidências (código, testes, repositórios)                                 |
+| Termos técnicos | Só quando relevantes                                                                                           |
+| Inglês          | Natural e idiomático, não tradução literal                                                                     |
+| Evitar          | Exageros profissionais, frases motivacionais genéricas, clichês ("soluções inovadoras", "transformar o mundo") |
+
+Assinatura pessoal: **"Compreender antes de construir."** / **"Understand before building."**
+
 ## Stack
 
 Next.js 16 (App Router, `src/`), React 19, TypeScript (strict), Tailwind CSS 4, CSS nativo, Motion (só quando agregar valor), Lucide React, next-intl, next-themes, Geist e Geist Mono (`next/font`), ESLint, Prettier, Vitest, Playwright, GitHub Actions e Vercel.

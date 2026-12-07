@@ -3,13 +3,153 @@
     "title": "Lailson Rodrigues — Desenvolvedor de Software",
     "description": "Portfólio de Lailson Rodrigues, desenvolvedor de software com foco em backend, APIs e arquitetura de sistemas."
   },
+  "Nav": {
+    "label": "Navegação principal",
+    "home": "Lailson Rodrigues — início",
+    "skipToContent": "Pular para o conteúdo",
+    "about": "Sobre",
+    "projects": "Projetos",
+    "lab": "Lab",
+    "contact": "Contato",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu",
+    "menu": "Menu"
+  },
+  "Theme": {
+    "toLight": "Ativar tema claro",
+    "toDark": "Ativar tema escuro"
+  },
+  "Language": {
+    "label": "Idioma",
+    "switchTo": "Mudar idioma para {language}",
+    "pt": "Português",
+    "en": "English"
+  },
   "Home": {
-    "name": "Lailson Rodrigues",
-    "status": "lailsonrodrigues.dev — em construção"
+    "location": "Embu das Artes, SP — Brasil",
+    "available": "Disponível para oportunidades"
+  },
+  "Hero": {
+    "name": "Lailson Rodrigues.",
+    "role": "Desenvolvedor de Software.",
+    "focus": "Backend · Python",
+    "intro": "Desenvolvo software com foco em backend, arquitetura de sistemas e engenharia de software. Gosto de entender o problema antes de escolher a solução.",
+    "ctaProjects": "Explorar projetos",
+    "ctaResume": "Currículo",
+    "resumeSoon": "em breve"
+  },
+  "About": {
+    "label": "Sobre",
+    "title": "Um pouco sobre mim.",
+    "description": "Minha trajetória, interesses e maneira de pensar sobre software.",
+    "p1": "Sou desenvolvedor de software, técnico em Desenvolvimento de Sistemas pela Etec e estudante de Análise e Desenvolvimento de Sistemas. Meu interesse principal está no backend, na arquitetura de sistemas e na engenharia de software.",
+    "p2": "Gosto de entender não só como um sistema funciona, mas por que ele foi construído daquela forma e como pode melhorar. Aprendo construindo: projetos práticos onde exploro padrões arquiteturais, testes, integração de sistemas, automação e inteligência artificial.",
+    "p3": "Também uso a programação como forma de expressão. Alguns dos meus projetos não resolvem problema nenhum: são simulações e experimentos que surgem da curiosidade, e eles estão no Lab.",
+    "timelineTitle": "Trajetória",
+    "education": "Formação",
+    "experience": "Experiência",
+    "philosophyLabel": "Filosofia de desenvolvimento",
+    "philosophyTitle": "Mais do que escrever código.",
+    "philosophyIntro": "Acredito que um bom software começa pela compreensão do problema, não pela escolha da tecnologia.",
+    "inPractice": "Na prática"
+  },
+  "Stack": {
+    "label": "Stack",
+    "title": "Tecnologias e competências.",
+    "description": "Ferramentas, conhecimentos e princípios que utilizo para construir software.",
+    "core": "Stack principal",
+    "coreHint": "Uso em projetos com frequência",
+    "additional": "Complementares",
+    "additionalHint": "Já utilizei em projetos ou no curso",
+    "learning": "Estudando",
+    "learningHint": "Em aprendizado ativo",
+    "practices": "Práticas de engenharia",
+    "practicesHint": "Com evidência nos repositórios"
+  },
+  "Projects": {
+    "label": "Projetos",
+    "title": "Da ideia à implementação.",
+    "description": "Projetos que representam minha evolução técnica e minha abordagem na resolução de problemas.",
+    "featured": "Projeto principal",
+    "inDevelopment": "Em desenvolvimento",
+    "viewProject": "Ver projeto",
+    "illustration": "Ilustração",
+    "viewAll": "Ver todos os projetos"
+  },
+  "Lab": {
+    "label": "Lab",
+    "title": "Além do código convencional.",
+    "description": "Um espaço para curiosidade, criatividade e experimentação através da programação.",
+    "p1": "Nem todo projeto precisa resolver um problema.",
+    "p2": "Às vezes, programar é simplesmente uma maneira de explorar uma ideia, satisfazer uma curiosidade ou criar algo que eu gostaria que existisse.",
+    "p3": "O Lab é meu espaço de experimentação, onde desenvolvo pequenas aplicações, simulações, experiências interativas e projetos criativos sem necessariamente seguir objetivos comerciais ou profissionais.",
+    "p4": "Aqui, a curiosidade é o ponto de partida.",
+    "viewExperiment": "Ver experimento",
+    "viewAll": "Ver o Lab"
+  },
+  "Contact": {
+    "label": "Contato",
+    "title": "Vamos construir algo?",
+    "p1": "Estou aberto a oportunidades profissionais, colaborações e conversas sobre tecnologia, engenharia de software e novas ideias.",
+    "p2": "Se você acredita que podemos criar algo interessante juntos, entre em contato.",
+    "email": "E-mail",
+    "copy": "Copiar e-mail",
+    "copied": "Copiado",
+    "resume": "Currículo",
+    "resumeSoon": "Em breve",
+    "opensInNewTab": "(abre em nova aba)"
+  },
+  "Footer": {
+    "signature": "Compreender antes de construir.",
+    "location": "São Paulo, Brasil",
+    "backToTop": "Voltar ao topo"
   },
   "NotFound": {
     "title": "Página não encontrada",
     "description": "O endereço acessado não existe ou foi movido.",
     "back": "Voltar ao início"
+  },
+  "ProjectsPage": {
+    "label": "Projetos",
+    "title": "Projetos",
+    "description": "Estudos de caso técnicos: o problema, as decisões e como cada sistema foi construído.",
+    "metaDescription": "Projetos de Lailson Rodrigues: backend, APIs, sistemas e inteligência artificial."
+  },
+  "LabPage": {
+    "label": "Lab",
+    "title": "Lab",
+    "description": "Experimentos, simulações e aplicações que nasceram da curiosidade.",
+    "metaDescription": "Experimentos de programação criativa de Lailson Rodrigues."
+  },
+  "CaseStudy": {
+    "back": "Todos os projetos",
+    "backLab": "Lab",
+    "onThisPage": "Nesta página",
+    "overview": "Visão geral",
+    "role": "Meu papel",
+    "problem": "Problema",
+    "solution": "Solução",
+    "architecture": "Arquitetura",
+    "features": "Funcionalidades",
+    "decisions": "Decisões de engenharia",
+    "challenges": "Desafios",
+    "testing": "Testes",
+    "metrics": "Em números",
+    "limitations": "Limitações conhecidas",
+    "roadmap": "Próximos passos",
+    "repository": "Repositório",
+    "viewRepository": "Ver código no GitHub",
+    "status": "Status",
+    "stack": "Stack",
+    "statusActive": "Ativo",
+    "statusInDevelopment": "Em desenvolvimento",
+    "statusCompleted": "Concluído",
+    "next": "Próximo projeto",
+    "about": "Sobre",
+    "highlights": "Como funciona",
+    "demo": "Demonstração",
+    "openDemo": "Abrir em tela cheia",
+    "technology": "Tecnologia",
+    "architectureDiagram": "Diagrama de camadas da arquitetura"
   }
 }

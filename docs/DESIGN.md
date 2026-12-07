@@ -144,6 +144,7 @@ Fixa, com 64 px de altura.
 Cada seção abre com um índice em mono e um título curto: `01 — Sobre`, `02 — Stack`, `03 — Projetos`, `04 — Lab`, `05 — Contato`.
 
 - **Sobre:** apresentação em texto à esquerda. À direita, uma linha do tempo de formação e experiência (anos em mono).
+  Abaixo vem a **filosofia de desenvolvimento**: quatro princípios, cada um com uma linha "Na prática" que aponta uma evidência real no código.
 - **Stack:** três blocos (Principal, Complementares e Estudando) mais "Práticas de engenharia". Itens em texto com hierarquia, sem barras de progresso e sem excesso de badges.
 - **Projetos:** Bento Grid (abaixo).
 - **Lab:** dois cards grandes de imagem. É a seção com mais personalidade. Pixel art com `image-rendering: pixelated`.

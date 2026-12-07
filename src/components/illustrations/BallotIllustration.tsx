@@ -1,0 +1,26 @@
+// Abstract vote count: unlabeled proportions, no real data.
+const rows = [
+  { label: "01", value: 0.82 },
+  { label: "02", value: 0.56 },
+  { label: "03", value: 0.34 },
+  { label: "∅", value: 0.12 },
+  { label: "×", value: 0.07 },
+];
+
+export function BallotIllustration() {
+  return (
+    <div aria-hidden="true" className="flex w-full flex-col gap-2.5">
+      {rows.map((row, i) => (
+        <div key={row.label} className="flex items-center gap-3">
+          <span className="w-5 font-mono text-[11px] text-muted">{row.label}</span>
+          <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-foreground/[0.06]">
+            <span
+              className={i === 0 ? "block h-full bg-foreground" : "block h-full bg-foreground/35"}
+              style={{ width: `${row.value * 100}%` }}
+            />
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
