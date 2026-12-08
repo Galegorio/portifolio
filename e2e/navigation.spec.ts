@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 import { pages } from "./pages";
 
@@ -147,6 +148,13 @@ test.describe("SEO", () => {
       const image = await page.locator('meta[property="og:image"]').getAttribute("content");
       expect(image).toMatch(/^https:\/\/lailsonroodrigues\.dev\//);
       const local = new URL(image!).pathname;
+      // `next start` is lenient; Vercel follows the routes manifest strictly. The image URL must
+      // match a registered image route, not fall through to the [...rest] catch-all.
+      const manifest = JSON.parse(readFileSync(".next/routes-manifest.json", "utf8")) as {
+        dynamicRoutes: { page: string; regex: string }[];
+      };
+      const route = manifest.dynamicRoutes.find((r) => new RegExp(r.regex).test(local));
+      expect(route?.page, local).toContain("opengraph-image");
       const response = await request.get(local);
       expect(response.status()).toBe(200);
       expect(response.headers()["content-type"]).toBe("image/png");
