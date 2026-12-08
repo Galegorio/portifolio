@@ -64,15 +64,16 @@ Regra: cada fase só começa com autorização, e cada etapa termina com valida�
 - [ ] Currículo público (sem telefone) e links profissionais
 - [x] Revisão de responsividade (390, 768 e 1440 px, temas claro e escuro)
 
-## Fase 6 — Qualidade · `v0.9.0`
+## Fase 6 — Qualidade · `v0.9.0` · em revisão
 
-- [ ] Vitest
-- [ ] Playwright
-- [ ] Auditoria de acessibilidade (WCAG 2.2 AA)
-- [ ] Otimização de performance (metas Lighthouse)
-- [ ] SEO: `sitemap.ts`, `robots.ts`, Open Graph por página, JSON-LD `Person`
-- [ ] GitHub Actions (lint, typecheck, testes, build)
-- [ ] Validar o build de produção
+- [x] Vitest (dados, mensagens e metadata)
+- [x] Playwright (navegação, idioma, tema, teclado, SEO; desktop e mobile)
+- [x] Auditoria de acessibilidade (WCAG 2.2 AA) automatizada com axe-core
+- [ ] Revisão manual com leitor de tela
+- [ ] Otimização de performance (metas Lighthouse): medir no Chrome DevTools
+- [x] SEO: `sitemap.ts`, `robots.ts`, Open Graph por página, JSON-LD `Person`
+- [x] GitHub Actions (lint, typecheck, testes, build)
+- [x] Validar o build de produção
 
 ## Fase 7 — Publicação · `v1.0.0`
 

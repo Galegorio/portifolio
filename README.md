@@ -33,15 +33,17 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-| Comando                | Descrição                   |
-| ---------------------- | --------------------------- |
-| `npm run dev`          | Servidor de desenvolvimento |
-| `npm run build`        | Build de produção           |
-| `npm start`            | Executa o build de produção |
-| `npm run lint`         | ESLint                      |
-| `npm run typecheck`    | Verificação de tipos        |
-| `npm run format`       | Formata o código (Prettier) |
-| `npm run format:check` | Verifica a formatação       |
+| Comando                | Descrição                                            |
+| ---------------------- | ---------------------------------------------------- |
+| `npm run dev`          | Servidor de desenvolvimento                          |
+| `npm run build`        | Build de produção                                    |
+| `npm start`            | Executa o build de produção                          |
+| `npm run lint`         | ESLint                                               |
+| `npm run typecheck`    | Verificação de tipos                                 |
+| `npm run format`       | Formata o código (Prettier)                          |
+| `npm run format:check` | Verifica a formatação                                |
+| `npm test`             | Testes unitários (Vitest)                            |
+| `npm run test:e2e`     | Testes Playwright + axe (rode `npm run build` antes) |
 
 ## Documentação
 
@@ -52,7 +54,7 @@ npm run dev        # http://localhost:3000
 
 ## Status
 
-🚧 Em desenvolvimento: Fase 5 (refinamento). Falta publicar o currículo e revisar o inglês.
+🌐 No ar em [lailsonroodrigues.dev](https://lailsonroodrigues.dev). 🚧 Fase 6 (qualidade) em revisão. Falta publicar o currículo e revisar o inglês.
 
 ## Autor
 

@@ -11,6 +11,8 @@ type ProjectCardProps = {
   project: Project;
   variant?: ProjectCardVariant;
   className?: string;
+  /** h3 under a section heading (home), h2 directly under a page h1 (catalogs). */
+  headingLevel?: "h2" | "h3";
 };
 
 const visualByVariant: Record<ProjectCardVariant, string> = {
@@ -24,7 +26,12 @@ const visualByVariant: Record<ProjectCardVariant, string> = {
  * Whole-card link (stretched over the title link), illustration area and a factual body.
  * Detail pages arrive in Phase 4.
  */
-export function ProjectCard({ project, variant = "standard", className }: ProjectCardProps) {
+export function ProjectCard({
+  project,
+  variant = "standard",
+  className,
+  headingLevel: Heading = "h3",
+}: ProjectCardProps) {
   const locale = useLocale();
   const t = useTranslations("Projects");
   const href = `/${project.kind === "lab" ? "lab" : "projects"}/${project.slug}`;
@@ -66,7 +73,7 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
           {project.note ? <span>· {project.note[locale]}</span> : null}
         </div>
 
-        <h3
+        <Heading
           className={cn(
             "font-medium tracking-[-0.02em]",
             isFeature ? "text-[clamp(1.75rem,3vw,2.25rem)] leading-tight" : "text-xl",
@@ -78,7 +85,7 @@ export function ProjectCard({ project, variant = "standard", className }: Projec
           >
             {project.title}
           </Link>
-        </h3>
+        </Heading>
 
         <p
           className={cn("text-pretty text-muted", isFeature ? "max-w-[46ch] text-base" : "text-sm")}

@@ -9,10 +9,11 @@ export function Logo({ onNavigate }: { onNavigate?: () => void }) {
     <Link
       href="/"
       onClick={onNavigate}
-      aria-label={t("home")}
       className="text-lg font-semibold tracking-[-0.04em] text-foreground transition-opacity duration-200 hover:opacity-70"
     >
       lr<span className="text-muted">.</span>
+      {/* Visible text stays in the accessible name (WCAG 2.5.3 Label in Name). */}
+      <span className="sr-only"> {t("home")}</span>
     </Link>
   );
 }

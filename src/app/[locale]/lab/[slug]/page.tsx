@@ -10,7 +10,8 @@ import { Container } from "@/components/ui/Container";
 import { labStudies } from "@/data/lab-studies";
 import { labProjects } from "@/data/projects";
 import type { Locale } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, pageOpenGraph } from "@/lib/metadata";
+import { siteConfig } from "@/lib/site";
 
 export const dynamicParams = false;
 
@@ -35,6 +36,12 @@ export async function generateMetadata({
     title: found.project.title,
     description: found.project.summary[l],
     alternates: localizedAlternates(l, `/lab/${slug}`),
+    openGraph: pageOpenGraph(
+      l,
+      `/lab/${slug}`,
+      `${found.project.title} — ${siteConfig.name}`,
+      found.project.summary[l],
+    ),
   };
 }
 
