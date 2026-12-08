@@ -8,7 +8,8 @@ import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { featuredProjects } from "@/data/projects";
 import type { Locale } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, pageOpenGraph } from "@/lib/metadata";
+import { siteConfig } from "@/lib/site";
 
 export async function generateMetadata({
   params,
@@ -19,6 +20,12 @@ export async function generateMetadata({
     title: t("title"),
     description: t("metaDescription"),
     alternates: localizedAlternates(locale, "/projects"),
+    openGraph: pageOpenGraph(
+      locale,
+      "/projects",
+      `${t("title")} — ${siteConfig.name}`,
+      t("metaDescription"),
+    ),
   };
 }
 
@@ -35,6 +42,7 @@ export default function ProjectsPage({ params }: PageProps<"/[locale]/projects">
       />
       <Container className="flex flex-col gap-14 py-20 md:py-28">
         <SectionHeading
+          as="h1"
           index="03"
           label={t("label")}
           title={t("title")}
@@ -47,7 +55,7 @@ export default function ProjectsPage({ params }: PageProps<"/[locale]/projects">
               data-reveal
               style={{ "--reveal-delay": `${(i % 2) * 80}ms` } as React.CSSProperties}
             >
-              <ProjectCard project={project} className="h-full" />
+              <ProjectCard project={project} headingLevel="h2" className="h-full" />
             </div>
           ))}
         </SpotlightGroup>

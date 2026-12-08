@@ -8,7 +8,8 @@ import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { labProjects } from "@/data/projects";
 import type { Locale } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, pageOpenGraph } from "@/lib/metadata";
+import { siteConfig } from "@/lib/site";
 
 export async function generateMetadata({ params }: PageProps<"/[locale]/lab">): Promise<Metadata> {
   const locale = (await params).locale as Locale;
@@ -17,6 +18,12 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/lab">): 
     title: t("title"),
     description: t("metaDescription"),
     alternates: localizedAlternates(locale, "/lab"),
+    openGraph: pageOpenGraph(
+      locale,
+      "/lab",
+      `${t("title")} — ${siteConfig.name}`,
+      t("metaDescription"),
+    ),
   };
 }
 
@@ -34,6 +41,7 @@ export default function LabPage({ params }: PageProps<"/[locale]/lab">) {
       />
       <Container className="flex flex-col gap-14 py-20 md:py-28">
         <SectionHeading
+          as="h1"
           index="04"
           label={t("label")}
           title={t("title")}
@@ -55,7 +63,7 @@ export default function LabPage({ params }: PageProps<"/[locale]/lab">) {
                 data-reveal
                 style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
               >
-                <ProjectCard project={project} variant="lab" className="h-full" />
+                <ProjectCard project={project} variant="lab" headingLevel="h2" className="h-full" />
               </div>
             ))}
           </SpotlightGroup>

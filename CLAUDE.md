@@ -1,4 +1,4 @@
-# CLAUDE.md — Portfolio (lailsonrodrigues.dev)
+# CLAUDE.md — Portfolio (lailsonroodrigues.dev)
 
 Instruções persistentes para o Claude Code neste repositório. Leia este arquivo e os documentos de `docs/` antes de propor ou alterar qualquer coisa.
 
@@ -8,7 +8,7 @@ Instruções persistentes para o Claude Code neste repositório. Leia este arqui
 
 Portfólio pessoal e profissional de **Lailson Rodrigues**. O site é bilíngue (PT-BR e EN), estático, com tema claro e escuro.
 
-- Domínio: `lailsonrodrigues.dev`. Repositório: `Galegorio/portfolio`. Meta de lançamento: `v1.0.0`.
+- Domínio: `lailsonroodrigues.dev`. Repositório: `Galegorio/portifolio`. Meta de lançamento: `v1.0.0`.
 - Conceito visual: **Minimalismo Interativo**. Filosofia: _"Minimalista na aparência, sofisticado na execução."_
 - O próprio portfólio é um projeto de engenharia e deve refletir boas práticas de arquitetura, acessibilidade e performance.
 
@@ -67,7 +67,7 @@ Esta versão do Next.js tem APIs diferentes das versões antigas, por exemplo `p
 - **Server Components por padrão.** Use `"use client"` só para interatividade: tema, idioma, menu mobile, spotlight e animações.
 - **Separação:** dados em `src/data/` (TypeScript tipado), textos de interface em `messages/{pt,en}.json`, tipos em `src/types/`, utilitários em `src/lib/`.
 - **Tokens de design** ficam em variáveis CSS em `src/app/globals.css`, expostos ao Tailwind via `@theme`. Não use cores hex soltas nos componentes.
-- **Componentes:** pequenos, compostos e reutilizáveis, organizados em `components/{layout,sections,ui,effects,providers}`. Não use `any`. Evite abstrações prematuras.
+- **Componentes:** pequenos, compostos e reutilizáveis, organizados em `components/{layout,sections,ui,effects,providers,seo}`. Não use `any`. Evite abstrações prematuras.
 - **Geração estática:** use `generateStaticParams` para locales e slugs.
 - **i18n:** rotas `/pt` e `/en`, com português como fallback. Todo texto visível passa pelo next-intl e precisa existir nos dois idiomas.
 - **Diretórios:** não crie diretórios vazios. Crie cada um quando receber o primeiro arquivo.
@@ -100,9 +100,11 @@ npm run lint          # ESLint
 npm run typecheck     # next typegen + tsc --noEmit
 npm run format        # Prettier (escreve)
 npm run format:check  # Prettier (verifica)
+npm test              # Vitest (dados, mensagens, metadata)
+npm run test:e2e      # Playwright + axe (depois de npm run build)
 ```
 
-Antes de dar uma etapa como concluída, rode `typecheck`, `lint`, `format:check` e `build`.
+Antes de dar uma etapa como concluída, rode `typecheck`, `lint`, `format:check`, `test`, `build` e `test:e2e`.
 
 ## Git
 
