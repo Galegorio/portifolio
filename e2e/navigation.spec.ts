@@ -85,6 +85,18 @@ test.describe("theme", () => {
     await page.reload();
     await expect(html).toHaveClass(/dark/);
   });
+
+  test("applies the saved theme before hydration (no flash)", async ({ page, request }) => {
+    // The inline theme script must stay executable in the server HTML.
+    const html = await (await request.get("/en")).text();
+    expect(html).not.toMatch(/<script[^>]*type="text\/plain"/);
+
+    await page.addInitScript(() => localStorage.setItem("theme", "dark"));
+    await page.emulateMedia({ colorScheme: "light" });
+    await page.goto("/en", { waitUntil: "commit" });
+    await page.waitForFunction(() => document.body !== null);
+    await expect(page.locator("html")).toHaveClass(/dark/);
+  });
 });
 
 test.describe("keyboard", () => {
@@ -162,5 +174,21 @@ test.describe("SEO", () => {
     expect(data["@type"]).toBe("Person");
     expect(data.name).toBe("Lailson Rodrigues");
     expect(json).not.toMatch(/@gmail|telephone|email/i);
+  });
+});
+
+test.describe("security", () => {
+  test("sends baseline security headers", async ({ request }) => {
+    const headers = (await request.get("/pt")).headers();
+    expect(headers["x-content-type-options"]).toBe("nosniff");
+    expect(headers["x-frame-options"]).toBe("SAMEORIGIN");
+    expect(headers["referrer-policy"]).toBe("strict-origin-when-cross-origin");
+    expect(headers["x-powered-by"]).toBeUndefined();
+  });
+
+  test("the Little Universe demo still loads in its sandboxed iframe", async ({ page }) => {
+    await page.goto("/en/lab/little-universe");
+    const frame = page.frameLocator("iframe");
+    await expect(frame.locator("canvas").first()).toBeAttached({ timeout: 15_000 });
   });
 });

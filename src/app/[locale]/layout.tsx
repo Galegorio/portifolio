@@ -60,6 +60,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   return (
     <html
       lang={localeTags[locale]}
+      // Lets Next.js skip smooth scrolling on route changes (CSS keeps it for anchors).
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >

@@ -168,6 +168,9 @@ A tipagem forte garante que todo projeto tenha conteúdo nos dois idiomas, que s
 | 012 | **Vitest em ambiente `node`, sem jsdom nem Testing Library; `@types/node` 24** | Os testes unitários cobrem dados e funções puras. A interface é testada no navegador real pelo Playwright. O jsdom 31 exigiria Node 24.15+ |
 | 013 | **Imagens Open Graph geradas com `next/og` (`opengraph-image.tsx`) em cada segmento** | Imagem monocromática no estilo do site, sem screenshots. O Next substitui o objeto `openGraph` por segmento em vez de mesclar, então cada página usa `pageOpenGraph()` e cada segmento com metadata própria tem sua imagem. O `alt` vem direto dos JSON de mensagens, porque `generateImageMetadata` roda no build sem requisição |
 | 014 | **Texto visível dentro do nome acessível (logo e troca de idioma)** | WCAG 2.5.3 (Label in Name): o texto extra vai em `sr-only` em vez de `aria-label`, e o `lang` fica só no código do idioma |
+| 015 | **Troca de idioma com navegação completa (`<a>`) e script do next-themes como `text/plain` no cliente** | `[locale]/layout.tsx` é o layout raiz. Trocar de layout raiz no cliente (idioma, boundary de 404) remontava o next-themes, que recriava seu `<script>` e o React acusava erro em dev. No HTML do servidor o script continua executável, para evitar flash de tema |
+| 016 | **Cabeçalhos de segurança básicos em `next.config.ts`, sem CSP por enquanto** | `nosniff`, `Referrer-Policy`, `X-Frame-Options: SAMEORIGIN` (o Lab embute a própria demo) e `Permissions-Policy`. Uma CSP exigiria nonces e renderização dinâmica por causa dos scripts inline |
+| 017 | **`data-scroll-behavior="smooth"` no `<html>`** | No Next 16, sem esse atributo a rolagem suave do CSS também valeria nas trocas de página. Com ele, a navegação vai direto ao topo e as âncoras continuam suaves |
 
 ## 10. Publicação
 
