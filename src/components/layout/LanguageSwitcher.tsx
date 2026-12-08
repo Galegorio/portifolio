@@ -31,11 +31,11 @@ export function LanguageSwitcher({ className }: { className?: string }) {
               <Link
                 href={pathname}
                 locale={locale}
-                lang={locale === "pt" ? "pt-BR" : locale}
-                aria-label={t("switchTo", { language: t(locale) })}
                 className="rounded px-1 py-2 text-muted uppercase transition-colors duration-200 hover:text-foreground"
               >
-                {locale}
+                <span lang={locale === "pt" ? "pt-BR" : locale}>{locale}</span>
+                {/* Visible code stays in the accessible name (WCAG 2.5.3 Label in Name). */}
+                <span className="sr-only"> — {t("switchTo", { language: t(locale) })}</span>
               </Link>
             )}
           </span>

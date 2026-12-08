@@ -10,7 +10,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { localeTags, routing } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, pageOpenGraph } from "@/lib/metadata";
 import { siteConfig } from "@/lib/site";
 import "../globals.css";
 
@@ -46,6 +46,8 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     title: { default: t("title"), template: `%s — ${siteConfig.name}` },
     description: t("description"),
     alternates: localizedAlternates(locale),
+    openGraph: pageOpenGraph(locale, "", t("title"), t("description")),
+    twitter: { card: "summary_large_image" },
   };
 }
 

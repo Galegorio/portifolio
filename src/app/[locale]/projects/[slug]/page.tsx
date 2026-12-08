@@ -12,7 +12,8 @@ import { caseStudies } from "@/data/case-studies";
 import { featuredProjects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
-import { localizedAlternates } from "@/lib/metadata";
+import { localizedAlternates, pageOpenGraph } from "@/lib/metadata";
+import { siteConfig } from "@/lib/site";
 import type { ProjectStatus } from "@/types/content";
 
 export const dynamicParams = false;
@@ -38,6 +39,12 @@ export async function generateMetadata({
     title: found.project.title,
     description: found.project.summary[l],
     alternates: localizedAlternates(l, `/projects/${slug}`),
+    openGraph: pageOpenGraph(
+      l,
+      `/projects/${slug}`,
+      `${found.project.title} — ${siteConfig.name}`,
+      found.project.summary[l],
+    ),
   };
 }
 

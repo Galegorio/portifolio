@@ -69,7 +69,7 @@ portfolio/
 │   │   ├── favicon.ico
 │   │   ├── sitemap.ts                * Fase 6
 │   │   └── robots.ts                 * Fase 6
-│   ├── components/                   ui · layout · sections · effects · providers · illustrations · case-study
+│   ├── components/                   ui · layout · sections · effects · providers · illustrations · case-study · seo
 │   ├── data/                         projects · case-studies · lab-studies · profile · timeline · principles · stack · navigation
 │   ├── hooks/                        useScrolled · useActiveSection · useMounted
 │   ├── i18n/
@@ -144,10 +144,11 @@ A tipagem forte garante que todo projeto tenha conteúdo nos dois idiomas, que s
 | ESLint | `npm run lint` | Qualidade (core-web-vitals + typescript + prettier) |
 | Prettier | `npm run format:check` | Formatação (`docs/` fica de fora) |
 | Build | `npm run build` | Validação final |
-| Vitest | Fase 6 | Utilitários e dados (por exemplo, todo projeto tem os dois idiomas) |
-| Playwright | Fase 6 | Navegação, idioma, tema, persistência, rotas, links, currículo, responsividade e console sem erros |
-| Lighthouse | Fase 6 | Performance, SEO e acessibilidade |
-| GitHub Actions | Fase 6 | lint, typecheck, testes e build em cada PR |
+| Vitest | `npm test` | Dados e utilitários: todo campo localizado existe nos dois idiomas, mensagens PT/EN com as mesmas chaves e placeholders, slugs únicos, estudo de caso para cada projeto, links de repositório válidos, perfil sem telefone, canonical e hreflang |
+| Playwright | `npm run test:e2e` | Roda contra o build de produção (`npm run build` antes). Desktop e mobile: rotas, redirecionamento por idioma, 404, troca de idioma com cookie, tema persistido, skip link, menu mobile com Esc, nenhuma rolagem lateral, console sem erros, canonical/hreflang, imagens Open Graph, robots, sitemap e JSON-LD |
+| axe-core | `npm run test:e2e` | Auditoria WCAG 2.2 AA de todas as páginas, nos temas claro e escuro (o iframe do Little Universe fica de fora) |
+| Lighthouse | Manual (Chrome DevTools) | Performance, SEO e acessibilidade |
+| GitHub Actions | `.github/workflows/ci.yml` | Em cada push e PR para `develop` e `main`: format, lint, typecheck, testes unitários, build e testes Playwright |
 
 ## 9. Registro de decisões (ADR)
 
@@ -164,6 +165,9 @@ A tipagem forte garante que todo projeto tenha conteúdo nos dois idiomas, que s
 | 009 | **Estudos de caso em `src/data/case-studies.ts`, com todas as afirmações vindas do README e do código de cada repositório** | Regra de veracidade. As seções sem conteúdo real são omitidas automaticamente |
 | 010 | **Little Universe em `<iframe sandbox="allow-scripts">`, sem `allow-same-origin`** | O experimento roda isolado do site (origem opaca), sem acesso a cookies nem ao DOM do portfólio. O arquivo foi revisado antes de ser publicado. Ele carrega a fonte Pixelify Sans do Google Fonts, a única requisição externa. Ao atualizar o experimento, é preciso copiar o arquivo de novo |
 | 011 | **`tailwindStylesheet` no `.prettierrc`** | Sem ele, o plugin do Prettier não conhece os tokens personalizados e ordena as classes errado |
+| 012 | **Vitest em ambiente `node`, sem jsdom nem Testing Library; `@types/node` 24** | Os testes unitários cobrem dados e funções puras. A interface é testada no navegador real pelo Playwright. O jsdom 31 exigiria Node 24.15+ |
+| 013 | **Imagens Open Graph geradas com `next/og` (`opengraph-image.tsx`) em cada segmento** | Imagem monocromática no estilo do site, sem screenshots. O Next substitui o objeto `openGraph` por segmento em vez de mesclar, então cada página usa `pageOpenGraph()` e cada segmento com metadata própria tem sua imagem. O `alt` vem direto dos JSON de mensagens, porque `generateImageMetadata` roda no build sem requisição |
+| 014 | **Texto visível dentro do nome acessível (logo e troca de idioma)** | WCAG 2.5.3 (Label in Name): o texto extra vai em `sr-only` em vez de `aria-label`, e o `lang` fica só no código do idioma |
 
 ## 10. Publicação
 
